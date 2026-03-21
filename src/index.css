@@ -1,0 +1,110 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+/* ================= ROOT VARIABLES ================= */
+:root {
+  --primary: #2BBA82;
+  --primary-dark: #23996A;
+  --primary-light: #6ED6A8;
+
+  --secondary: #F4D501;
+  --accent: #14C38E;
+
+  --text-dark: #0F172A;
+  --text: #334155;
+  --text-light: #64748B;
+
+  --bg-main: #F8FAFC;
+  --border: #E2E8F0;
+  --bg-light:rgb(255,246,240);
+  --radius: 10px;
+  --transition: 0.3s ease;
+}
+
+.myyy{
+  background-color: var(--bg-light);
+}
+
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background: var(--bg-main);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+
+h1, h2, h3, h4 {
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 15px;
+  color: var(--text-light);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: var(--radius);
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  border: none;
+}
+
+.btn-primary {
+  background: var( --secondary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-outline {
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+
+
+
+
+
+
+
+
+/* ================= FORM ================= */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 15px;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+

@@ -1,9 +1,15 @@
+import { Route, Routes } from "react-router-dom";
 import "./App.css";
+import Header from "./component/header/Header";
+import Home from "./pages/home/Home";
 
 function App() {
   return (
     <>
-      <h1>Hello</h1>
+      <Header />
+      <Routes>
+        <Route path="/" element={<Home />} />
+      </Routes>
     </>
   );
 }
