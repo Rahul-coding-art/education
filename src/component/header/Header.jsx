@@ -220,7 +220,7 @@ const Header = () => {
             <Nav.Link as={Link} to="/">
               <i className="bi bi-telephone"></i> +01 123 456 7890
             </Nav.Link>
-            <Button className="btn btn-primary">Contact Us</Button>
+            <Button className="btn btn-primary yellow">Contact Us</Button>
           </Nav>
         </Navbar.Collapse>
       </Container>
