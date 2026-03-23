@@ -8,6 +8,10 @@
   --primary-light: #6ED6A8;
 
   --secondary: #F4D501;
+  --secondary-light: #FFF5B3;
+  
+  --cream:#fff6f0;
+
   --accent: #14C38E;
 
   --text-dark: #0F172A;
@@ -19,6 +23,7 @@
   --bg-light:rgb(255,246,240);
   --radius: 10px;
   --transition: 0.3s ease;
+  
 }
 
 .myyy{
@@ -42,11 +47,11 @@ body {
 
 h1, h2, h3, h4 {
   color: var(--text-dark);
-  margin-bottom: 10px;
+  margin-bottom: 0px;
 }
 
 p {
-  margin-bottom: 15px;
+  margin-bottom: 0;
   color: var(--text-light);
 }
 
@@ -66,13 +71,23 @@ a {
   border: none;
 }
 
-.btn-primary {
-  background: var( --secondary);
+.btn-primary.yellow {
+   background: conic-gradient(from 166.64deg at 21.67% 70.54%, var(--secondary-light) 0deg, var(--secondary) 360deg);
+
   color: #fff;
 }
 
-.btn-primary:hover {
-  background: var(--primary-dark);
+.btn-primary.yellow:hover {
+ background: conic-gradient(from 166.64deg at 21.67% 70.54%, var(--primary-dark) 0deg, var(--primary-light) 360deg);
+}
+
+.btn-primary.green {
+background: conic-gradient(from 166.64deg at 21.67% 70.54%, var(--primary-dark) 0deg, var(--primary-light) 360deg);
+  color: #fff;
+}
+
+.btn-primary.green:hover {
+  background: conic-gradient(from 166.64deg at 21.67% 70.54%, var(--secondary-light) 0deg, var(--secondary) 360deg);;
 }
 
 .btn-outline {
@@ -83,6 +98,10 @@ a {
 .btn-outline:hover {
   background: var(--primary);
   color: #fff;
+}
+
+.spacing{
+  padding: 5rem 0;
 }
 
 
