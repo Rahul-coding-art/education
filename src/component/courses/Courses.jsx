@@ -44,31 +44,33 @@ const Courses = () => {
           <Row>
             {filteredCourses.map((course, index) => (
               <Col lg={3} md={6} key={index} className="mb-4">
-                <div className="course-card">
-                  <img src={course.image} alt="" />
+                <Link to={`/courses/${course.id}`}>
+                  <div className="course-card">
+                    <img src={course.image} alt="" />
 
-                  <div className="course-body">
-                    <h5>{course.title}</h5>
+                    <div className="course-body">
+                      <h5>{course.title}</h5>
 
-                    <p className="rating">⭐⭐⭐⭐⭐ (4.8 / 2.6k)</p>
+                      <p className="rating">⭐⭐⭐⭐⭐ (4.8 / 2.6k)</p>
 
-                    <div className="price">
-                      <span className="new">${course.price}</span>
-                      <span className="old">${course.oldPrice}</span>
-                    </div>
+                      <div className="price">
+                        <span className="new">${course.price}</span>
+                        <span className="old">${course.oldPrice}</span>
+                      </div>
 
-                    <div className="meta">
-                      <span>
-                        <i className="bi bi-person-fill"></i> {course.students}{" "}
-                        Student
-                      </span>
-                      <span>
-                        <i className="bi bi-file-earmark-text-fill"></i>{" "}
-                        {course.lessons} Lessons
-                      </span>
+                      <div className="meta">
+                        <span>
+                          <i className="bi bi-person-fill"></i>{" "}
+                          {course.students} Student
+                        </span>
+                        <span>
+                          <i className="bi bi-file-earmark-text-fill"></i>{" "}
+                          {course.lessons} Lessons
+                        </span>
+                      </div>
                     </div>
                   </div>
-                </div>
+                </Link>
               </Col>
             ))}
           </Row>
