@@ -30,7 +30,9 @@ const Home = () => {
                 Best online education platforms offer flexible learning, quality
                 courses, and expert instructors.
               </p>
-              <Link className="btn btn-primary green">Find Courses</Link>
+              <Link className="btn btn-primary green" to="/courses">
+                Find Courses
+              </Link>
 
               <div className="instructor-hero">
                 <p className="hero-passage">250+ Instructors</p>

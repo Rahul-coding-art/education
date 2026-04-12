@@ -33,6 +33,8 @@ import testinomialUser1 from "./testinomial-user1.webp";
 import testinomialUser2 from "./testinomial-user2.webp";
 import testinomialUser3 from "./testinomial-user3.webp";
 
+import footerThumbnail from "./footer-thumbnail.webp";
+
 export const Images = {
   Logo,
   thumbnail,
@@ -67,4 +69,5 @@ export const Images = {
   testinomialUser1,
   testinomialUser2,
   testinomialUser3,
+  footerThumbnail,
 };
